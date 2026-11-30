@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+
+# Entornos virtuales de Python y caché
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Archivos temporales, registros y compilación
+*.log
+*.tmp
+*.temp
+dist/
+build/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

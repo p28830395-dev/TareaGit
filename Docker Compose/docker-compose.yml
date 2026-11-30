@@ -1,0 +1,16 @@
+version: "2.40.3+ds1-0ubuntu1" # version Especifica del archivo Docker Compose
+services: # Definir servicios de la aplicacion
+	web: # Nombre del servicio
+		image: ngix
+		ports:
+			- 8080:80
+		networks:
+			-app-network
+	redis:
+		image: redis:alpine
+		ports:
+			-app-network
+
+networks:
+	app-network:
+		driver: bridge
